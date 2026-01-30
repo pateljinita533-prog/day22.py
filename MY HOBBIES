@@ -1,0 +1,3 @@
+hobbies = ["studying"]
+for item in hobbies:
+    print("I like", item)
